@@ -199,3 +199,8 @@ rag_intern_task/
 - No deployment is included by design — `chainlit run app.py` runs it locally.
 - No LangChain / LlamaIndex: the retrieval, tool dispatch, and agent loop are
   written directly so the mechanics are explicit.
+## Screenshots
+<img width="2558" height="1390" alt="{5641F9DD-C52F-420D-8756-AFDDAC068901}" src="https://github.com/user-attachments/assets/98de6e6c-2252-4379-aff5-b3624b318ab7" />
+<img width="2560" height="1390" alt="{E6E71D43-8DD6-4789-BBFA-DC93D8D52D5D}" src="https://github.com/user-attachments/assets/4f5ae1f6-9092-433c-b2bb-334a67605986" />
+
+
