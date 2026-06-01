@@ -1,0 +1,10 @@
+.env
+.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+index/*
+!index/.gitkeep
+.chainlit/
+data/*.json

@@ -1,0 +1,15 @@
+{"question": "Who was the first person to walk on the Moon?", "expected": "Neil Armstrong", "type": "in_corpus"}
+{"question": "On what date did Apollo 11 land on the Moon?", "expected": "July 20, 1969", "type": "in_corpus"}
+{"question": "How tall was the Saturn V rocket?", "expected": "363 feet", "type": "in_corpus"}
+{"question": "What was the first artificial Earth satellite?", "expected": "Sputnik 1", "type": "in_corpus"}
+{"question": "When was Sputnik 1 launched?", "expected": "October 4, 1957", "type": "in_corpus"}
+{"question": "Who founded SpaceX and in what year?", "expected": "Elon Musk, 2002", "type": "in_corpus"}
+{"question": "Which spacecraft was the first to enter interstellar space?", "expected": "Voyager 1", "type": "cross_article"}
+{"question": "What engines powered the first stage of the Saturn V?", "expected": "Five F-1 engines", "type": "in_corpus"}
+{"question": "Who piloted the command module while Armstrong and Aldrin were on the surface?", "expected": "Michael Collins", "type": "in_corpus"}
+{"question": "What does Voyager 1 carry that is intended for extraterrestrial life?", "expected": "The Golden Record", "type": "in_corpus"}
+{"question": "What is the stated goal of SpaceX?", "expected": "Reduce space transport cost / enable Mars colonization", "type": "in_corpus"}
+{"question": "Where was Neil Armstrong born?", "expected": "Wapakoneta, Ohio", "type": "in_corpus"}
+{"question": "Which rocket launched Apollo 11?", "expected": "Saturn V", "type": "cross_article"}
+{"question": "What is the population of Mars?", "expected": "OUT_OF_SCOPE", "type": "out_of_scope"}
+{"question": "Who won the 2022 FIFA World Cup?", "expected": "OUT_OF_SCOPE", "type": "out_of_scope"}

@@ -1,0 +1,14 @@
+# LLM via Groq's OpenAI-compatible API (free tier). The openai SDK talks to it.
+openai>=1.30.0
+# Local embeddings - no API, no cost. Pulls in torch (large but one-time).
+sentence-transformers>=3.0.0
+# Vector store
+chromadb>=0.5.0
+# Chat UI
+chainlit>=1.1.0
+# Config / secrets
+python-dotenv>=1.0.0
+# Token counting for chunking
+tiktoken>=0.7.0
+# Corpus download
+wikipedia-api>=0.6.0
